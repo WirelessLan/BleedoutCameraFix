@@ -1,5 +1,5 @@
-# TestPlugin
-F4SE Plugin for Fallout 4
+# Bleedout Camera Fix
+F4SE Plugin for Fallout 4 that fixes a camera restore issue when bleedout is triggered repeatedly.
 
 ## Requirements
 * Building
@@ -15,8 +15,8 @@ F4SE Plugin for Fallout 4
 ```
 git clone https://github.com/powerof3/CommonLibF4
 cd CommonLibF4
-git clone https://github.com/WirelessLan/TestPlugin
-cd TestPlugin
+git clone https://github.com/WirelessLan/BleedoutCameraFix
+cd BleedoutCameraFix
 cmake --preset vs2022-windows-vcpkg
 cmake --build build --config Release
 ```
